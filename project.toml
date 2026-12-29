@@ -10,3 +10,52 @@ status = "released"
 [display]
 featured = false
 order = 6
+
+# Content of the project page on pamod.dev
+[page]
+tagline = "See the active network connections on your computer, which process owns each one, and how risky it looks"
+highlights = [
+  "Live tracking of TCP and UDP connections",
+  "Runs on Windows, with Linux and macOS planned",
+  "No data sent to external servers",
+  "Open source under the MIT license",
+]
+
+[[page.screenshots]]
+file = "screenshots/dashboard.png"
+caption = "The dashboard"
+
+[[page.tabs]]
+title = "Getting started"
+body = """
+To build from source you need Node.js 18 or later and Rust 1.70 or later.
+
+```bash
+npm install
+npm run tauri dev
+```
+
+Use `npm run tauri build` for a production build.
+"""
+
+[[page.tabs]]
+title = "Features"
+body = """
+- **Process identification**: maps each connection to its process name and PID
+- **Risk assessment**: scores connections as low, medium or high
+- **Filtering**: search and filter by protocol, state and risk level
+- **Export**: save connection data as JSON or CSV
+- **Auto-refresh**: every 3 or 5 seconds
+"""
+
+[[page.tabs.screenshots]]
+file = "screenshots/connections.png"
+caption = "The connections table"
+
+[[page.tabs]]
+title = "What it can't do"
+body = """
+- It doesn't send data to external servers
+- It doesn't read the contents of network packets
+- It doesn't scan beyond your local connections
+"""
